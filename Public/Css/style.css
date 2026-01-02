@@ -1,0 +1,186 @@
+/* --- 1. FONTS & CƠ BẢN --- */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: #000;
+    margin: 0;
+}
+
+a {
+    text-decoration: none !important;
+    transition: 0.3s;
+}
+
+/* --- 2. NAVBAR LAYOUT --- */
+.navbar {
+    background-color: #ffffff !important;
+    border-bottom: 1px solid #f0f0f0;
+    padding: 12px 0 !important;
+}
+
+/* Menu chính căn giữa */
+.nav-link {
+    font-weight: 700;
+    font-size: 13px !important;
+    text-transform: uppercase;
+    color: #000 !important;
+    padding: 0 15px !important;
+}
+
+.nav-link:hover {
+    color: #2f5acf !important;
+}
+
+/* Badge SALE lơ lửng */
+.sale-badge-percent {
+    position: absolute;
+    top: -10px;
+    right: 5px;
+    font-size: 10px;
+    color: #ff0000;
+    font-weight: 800;
+}
+
+/* --- 3. CỤM BÊN PHẢI (SEARCH, AUTH, CART) --- */
+.nav-right-zone {
+    display: flex;
+    align-items: center;
+    gap: 20px; /* Khoảng cách giữa các cụm */
+}
+
+/* Thanh tìm kiếm bo tròn chuẩn */
+.search-coolmate {
+    background-color: #f1f1f1;
+    border-radius: 25px;
+    padding: 6px 16px;
+    display: flex;
+    align-items: center;
+    width: 220px;
+    border: 1px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.search-coolmate:focus-within {
+    background-color: #fff;
+    border-color: #2f5acf;
+    box-shadow: 0 0 0 4px rgba(47, 90, 207, 0.1);
+}
+
+.search-coolmate input {
+    border: none;
+    background: transparent;
+    outline: none;
+    font-size: 14px;
+    width: 100%;
+    font-weight: 500;
+}
+
+.search-coolmate button {
+    border: none;
+    background: none;
+    color: #666;
+    padding: 0;
+    cursor: pointer;
+}
+
+/* Chữ Đăng nhập / Đăng ký */
+.auth-text-wrapper {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.auth-link {
+    color: #000 !important;
+    white-space: nowrap;
+}
+
+.auth-link:hover {
+    color: #2f5acf !important;
+}
+
+.auth-divider {
+    margin: 0 8px;
+    color: #ccc;
+    font-weight: 400;
+}
+
+/* Khi đã đăng nhập (User + Tên) */
+.user-logged-link {
+    display: flex;
+    align-items: center;
+    color: #000 !important;
+    font-weight: 700;
+    gap: 8px;
+}
+
+.user-name-text {
+    font-size: 14px;
+    max-width: 120px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Giỏ hàng & Badge nhỏ lơ lửng */
+/* Container của giỏ hàng */
+.cart-wrapper {
+    display: flex;
+    align-items: center;
+}
+
+.cart-icon-btn {
+    font-size: 22px; /* Độ to của túi xách */
+    color: #000;
+    text-decoration: none !important;
+    display: flex;
+    align-items: center;
+}
+
+/* Badge số lượng giỏ hàng - Sửa lỗi nằm rời rạc */
+.cart-badge-new {
+    position: absolute;
+    top: -6px;      /* Căn lên phía trên icon túi */
+    right: -10px;   /* Căn lệch sang phải túi */
+    background-color: red; /* Màu xanh đặc trưng Coolmate */
+    color: #fff;
+    font-size: 10px;
+    font-weight: 700;
+    min-width: 18px;
+    height: 18px;
+    border-radius: 50%; /* Tạo hình tròn */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #fff; /* Viền trắng để tách biệt với icon túi đen */
+    line-height: 1;
+}
+
+/* Hiệu ứng hover cho túi xách */
+.cart-icon-btn:hover {
+    color: #2f5acf;
+}
+
+/* --- 4. MEGA MENU (GIỮ NGUYÊN NẾU BẠN CÓ) --- */
+.nav-item.has-mega-menu { position: static; }
+.mega-menu {
+    position: absolute;
+    left: 0;
+    right: 0;
+    width: 100%;
+    background: #fff;
+    border-top: 1px solid #eee;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    padding: 30px 0;
+    display: none;
+    z-index: 1000;
+}
+.nav-item.has-mega-menu:hover .mega-menu {
+    display: block;
+}
+
+/* Phụ trợ Bootstrap */
+.no-caret::after { display: none !important; }
+.dropdown-menu { border-radius: 8px; border: none; box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
